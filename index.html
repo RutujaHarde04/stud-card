@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studnt cards</title>
+    <style>
+        .student-card {
+            border: 1px dashed black;
+            margin: 20px 40px;
+            padding: 10px;
+            font-size: 24px;
+            box-shadow: 5px 5px 5px grey;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+         .text-red {
+            color: tomato;
+        }
+    </style>
+</head>
+<body>
+    <h1>Students Cards</h1>
+    <div id="students-container"></div>
+
+           <script>
+            const students=[
+                "Amruta",
+                "Sharayu",
+                "Pallavi",
+                "Rutuja",
+                "Shivani",
+                "Anisha",
+                "Pratiksha",
+                 "Shrushti"
+               
+            ]
+
+          const studentsContainer=document.getElementById("students-container");
+
+           for(let i=0;i<students.length;i++){
+            studentsContainer.innerHTML +=`<div class="student-card">${students[i].toUpperCase()}
+             </div>`;
+          }
+           </script>
+</body>
+</html>
